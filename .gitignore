@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Blender temporary and backup files
+*.blend1
+*.blend2
+*.blend@
+/tmp/
+/cache/
+
+# Render outputs
+/renders/
+/output/
+
+# Operating system
+.DS_Store
+Thumbs.db
