@@ -1,0 +1,30 @@
+project:
+  name: my-2.5d-animation-skill
+  stage: foundation
+  language: en
+  target_output: mp4
+
+visual:
+  style: 2.5d
+  character: 2d_cartoon
+  environment: stylized_3d
+  lighting: soft_cinematic
+  camera_movement: true
+
+production:
+  approval_required_between_stages: true
+  prefer_free_software: true
+  render_test_before_final: true
+
+devices:
+  mobile:
+    role:
+      - github_browser
+      - claude_chat
+      - simple_text_editing
+  alpine_linux:
+    role:
+      - python_automation
+      - blender_scene_work
+      - ffmpeg_video_processing
+      - rendering
